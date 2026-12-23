@@ -13,7 +13,6 @@ any one provider. For a current task, check the actual service, access, cost and
 recovery path before choosing a host or moving anything. A free allowance is a
 limit to understand, not capacity that must be consumed.
 
-Use the shared [abundance direction](https://github.com/cambridgetcg/kingdom-workspace/blob/main/ABUNDANCE.md).
 This repository sets no revenue target, savings quota, migration obligation or
 permission to stop services, erase records, change accounts or publish archives.
 Private material stays private; public preservation requires an appropriate
